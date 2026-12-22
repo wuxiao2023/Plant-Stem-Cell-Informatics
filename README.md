@@ -51,6 +51,6 @@ Protein_sequences.txt: The id and corresponding protein sequences of resulting g
 
 When the execution is successful, the directory where txt is located will be output: Result path: ./OutFolder
 
-# Note
+# Note:
 
 According to GitHub website's policy, prohibit users from uploading files with memory greater than 100M. Therefore, we only uploaded the key code without the dependent tools. Please download the full version from PCWGdb (http://www.pcwgdb.org.cn/pcwgdb/web/download) to use directly.
