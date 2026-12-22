@@ -15,7 +15,6 @@
     10. render_tree.py: ete3 rendering script (circular tree, highlighted queries; starts from the right, one label per leaf).
 - PCWGi.jar: Main program, jar execution file
 
-![image-tools](/images/image01.png)
 
 # Preparing the input file
 
